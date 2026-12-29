@@ -1,0 +1,5 @@
+.env
+employee.db
+app
+app.exe
+*.exe
